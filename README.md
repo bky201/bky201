@@ -1,15 +1,14 @@
 <h1 align="center">Hi 👋, I'm Bekry Mohammed</h1>
-###
 
 <img data-importer="image" align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
 
-###
 
 <h3 align="center">A data engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bky201&label=Profile%20views&color=0e75b6&style=flat" alt="bky201" /> </p>
+<!-- [![trophy](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy) -->
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bky201" alt="bky201" /></a> </p>
+<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bky201&theme=onedark" alt="bky201" /></a> </p> -->
 
 - 📫 How to reach me **bekrye@gmail.com**
 
